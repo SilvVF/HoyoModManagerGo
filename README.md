@@ -1,3 +1,10 @@
+making https://github.com/SilvVF/mod_dini instead to match features of the below with open source code in go 
+use if u want wont make compatible or import feature
+both the new and recommended use the orange jackass in some form
+
+recommend https://gamebanana.com/tools/24598 if u want something that will be updated
+if u dont like ai https://gamebanana.com/tools/18214
+
 # Skin mod manager for Hoyo games and Wuthering Waves.
 * Browse Game Banana mod listsings.
 * Direct downloads of .rar .zip and .7zip files.
